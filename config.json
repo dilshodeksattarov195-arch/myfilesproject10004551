@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smspelete",
+        "uuid": 28357281,
+        "checksum": "xs22rq"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
